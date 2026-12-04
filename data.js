@@ -1,181 +1,181 @@
 const fullMarketData = [
   {
+    "ticker": "POLA",
+    "name": "Polar Power, Inc.",
+    "price": 0.35,
+    "change": 79.9,
+    "market_cap": "1.62M",
+    "type": "gainer",
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
+    "ticker": "SXTC",
+    "name": "China SXT Pharmaceuticals, Inc.",
+    "price": 5.2,
+    "change": 67.74,
+    "market_cap": "40.96K",
+    "type": "gainer",
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
+    "ticker": "EVRL",
+    "name": "Everli Global Holdings, Inc.",
+    "price": 0.74,
+    "change": 61.15,
+    "market_cap": "10.88M",
+    "type": "gainer",
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
+    "ticker": "FCHL",
+    "name": "Fitness Champs Holdings Limited",
+    "price": 2.17,
+    "change": 46.62,
+    "market_cap": "9.90K",
+    "type": "gainer",
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
+    "ticker": "BCTX",
+    "name": "BriaCell Therapeutics Corp.",
+    "price": 2.06,
+    "change": -35.83,
+    "market_cap": "27.92M",
+    "type": "loser",
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
     "ticker": "INV",
     "name": "Innventure, Inc.",
-    "price": 0.09,
-    "change": 78.78,
-    "market_cap": "5.33M",
+    "price": 0.19,
+    "change": -30.84,
+    "market_cap": "28.79M",
+    "type": "loser",
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
+    "ticker": "BDRX",
+    "name": "Biodexa Pharmaceuticals Plc",
+    "price": 2.88,
+    "change": 28.0,
+    "market_cap": "289.42K",
     "type": "gainer",
     "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
   },
   {
-    "ticker": "LOOP",
-    "name": "Loop Industries, Inc.",
-    "price": 0.32,
-    "change": 71.6,
-    "market_cap": "9.13M",
-    "type": "gainer",
+    "ticker": "RETO",
+    "name": "ReTo Eco-Solutions, Inc.",
+    "price": 7.53,
+    "change": -27.39,
+    "market_cap": "9.72M",
+    "type": "loser",
     "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
   },
   {
-    "ticker": "ISPC",
-    "name": "iSpecimen Inc.",
-    "price": 4.25,
-    "change": 53.99,
-    "market_cap": "2.66M",
-    "type": "gainer",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "FGL",
-    "name": "Founder Group Limited",
-    "price": 0.77,
-    "change": 45.86,
-    "market_cap": "910.03K",
-    "type": "gainer",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "LBGJ",
-    "name": "Li Bang International Corporation Inc.",
-    "price": 2.57,
-    "change": 42.78,
-    "market_cap": "1.28M",
-    "type": "gainer",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "SLGB",
-    "name": "Smart Logistics Global Limited",
-    "price": 0.2,
-    "change": 32.74,
-    "market_cap": "6.79M",
-    "type": "gainer",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "IZM",
-    "name": "ICZOOM Group Inc.",
-    "price": 0.78,
-    "change": 32.56,
-    "market_cap": "1.42M",
-    "type": "gainer",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "NBTX",
-    "name": "Nanobiotix S.A.",
-    "price": 39.66,
-    "change": 27.85,
-    "market_cap": "1.62B",
-    "type": "gainer",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "ICON",
-    "name": "Icon Energy Corp.",
-    "price": 1.05,
-    "change": 26.49,
-    "market_cap": "3.01M",
-    "type": "gainer",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "UK",
-    "name": "Ucommune International Ltd",
-    "price": 0.65,
-    "change": -26.14,
-    "market_cap": "400.92K",
+    "ticker": "CURV",
+    "name": "Torrid Holdings Inc.",
+    "price": 1.72,
+    "change": -25.22,
+    "market_cap": "229.35M",
     "type": "loser",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
   {
     "ticker": "JEM",
     "name": "707 Cayman Holdings Limited",
-    "price": 23.6,
-    "change": -26.11,
-    "market_cap": "22.21M",
-    "type": "loser",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "TLYS",
-    "name": "Tilly's, Inc.",
-    "price": 3.1,
-    "change": -25.12,
-    "market_cap": "126.63M",
-    "type": "loser",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "INLF",
-    "name": "INLIF Limited",
-    "price": 2.09,
-    "change": 25.11,
-    "market_cap": "159.20K",
+    "price": 2.5,
+    "change": 23.76,
+    "market_cap": "1.40M",
     "type": "gainer",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
   {
-    "ticker": "VWAV",
-    "name": "VisionWave Holdings, Inc.",
-    "price": 0.01,
-    "change": -20.55,
-    "market_cap": "21.06K",
+    "ticker": "SXTP",
+    "name": "60 Degrees Pharmaceuticals, Inc.",
+    "price": 4.62,
+    "change": 23.36,
+    "market_cap": "2.40M",
+    "type": "gainer",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "CHSN",
+    "name": "Chanson International Holding",
+    "price": 4.3,
+    "change": -21.68,
+    "market_cap": "127.49K",
     "type": "loser",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
   {
-    "ticker": "ANPA",
-    "name": "Rich Sparkle Holdings Limited",
-    "price": 1.17,
-    "change": -20.28,
-    "market_cap": "123.99M",
+    "ticker": "YMAT",
+    "name": "J-Star Holding Co., Ltd.",
+    "price": 0.47,
+    "change": 20.54,
+    "market_cap": "1.70M",
+    "type": "gainer",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "QUCY",
+    "name": "Quantum Cyber N.V.",
+    "price": 1.19,
+    "change": 20.2,
+    "market_cap": "86.37M",
+    "type": "gainer",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "FOFO",
+    "name": "Hang Feng Technology Innovation Co., Ltd.",
+    "price": 1.85,
+    "change": -18.86,
+    "market_cap": "17.95M",
     "type": "loser",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
   {
-    "ticker": "EZGO",
-    "name": "EZGO Technologies Ltd.",
-    "price": 4.27,
-    "change": -19.74,
-    "market_cap": "4.09M",
+    "ticker": "ADGM",
+    "name": "Adagio Medical Holdings, Inc.",
+    "price": 1.59,
+    "change": 18.66,
+    "market_cap": "1.32M",
+    "type": "gainer",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "AKAN",
+    "name": "Akanda Corp.",
+    "price": 2.61,
+    "change": -15.26,
+    "market_cap": "8.13M",
     "type": "loser",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
   {
-    "ticker": "VIVS",
-    "name": "VivoSim Labs, Inc.",
-    "price": 0.22,
-    "change": -19.49,
-    "market_cap": "5.60M",
+    "ticker": "BNAI",
+    "name": "Brand Engagement Network, Inc.",
+    "price": 8.79,
+    "change": -15.15,
+    "market_cap": "79.30M",
     "type": "loser",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
   {
-    "ticker": "AI",
-    "name": "C3.ai, Inc.",
-    "price": 8.96,
-    "change": -18.32,
-    "market_cap": "1.76B",
+    "ticker": "LX",
+    "name": "LexinFintech Holdings Ltd.",
+    "price": 0.57,
+    "change": -14.13,
+    "market_cap": "108.81M",
     "type": "loser",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
   {
-    "ticker": "SI",
-    "name": "Shoulder Innovations, Inc.",
-    "price": 19.55,
-    "change": -17.97,
-    "market_cap": "498.59M",
-    "type": "loser",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "BLBD",
-    "name": "Blue Bird Corporation",
-    "price": 47.39,
-    "change": -17.96,
-    "market_cap": "1.83B",
+    "ticker": "BFLR",
+    "name": "BlueFlare, Inc.",
+    "price": 0.02,
+    "change": -13.48,
+    "market_cap": "1.64M",
     "type": "loser",
     "catalyst": "Technical overnight price discovery / standard volume play."
   }
