@@ -1,182 +1,182 @@
 const fullMarketData = [
   {
-    "ticker": "ZCMD",
-    "name": "Zhongchao Inc.",
-    "price": 0.07,
-    "change": 37.28,
-    "market_cap": "223.17K",
-    "type": "gainer",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "YMAT",
-    "name": "J-Star Holding Co., Ltd.",
-    "price": 5.61,
-    "change": 34.86,
-    "market_cap": "1.76M",
-    "type": "gainer",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "TWG",
-    "name": "Top Wealth Group Holding Limited",
-    "price": 2.97,
-    "change": 33.18,
-    "market_cap": "1.83M",
-    "type": "gainer",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "DBGI",
-    "name": "Digital Brands Group, Inc.",
-    "price": 0.18,
-    "change": 32.49,
-    "market_cap": "1.72M",
-    "type": "gainer",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "COGT",
-    "name": "Cogent Biosciences, Inc.",
-    "price": 26.47,
-    "change": -31.19,
-    "market_cap": "4.54B",
+    "ticker": "FAMI",
+    "name": "Farmmi, Inc.",
+    "price": 0.37,
+    "change": -83.48,
+    "market_cap": "50.51M",
     "type": "loser",
     "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
   },
   {
-    "ticker": "CHGA",
-    "name": "Change Agents Corporation",
-    "price": 1.52,
-    "change": 31.04,
-    "market_cap": "2.22M",
-    "type": "gainer",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "FFAI",
-    "name": "Faraday Future Intelligent Electric Inc.",
-    "price": 0.12,
-    "change": 27.48,
-    "market_cap": "1.19M",
-    "type": "gainer",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "WFF",
-    "name": "WF Holding Limited",
-    "price": 0.87,
-    "change": -24.94,
-    "market_cap": "933.43K",
+    "ticker": "MEI",
+    "name": "Methode Electronics, Inc.",
+    "price": 7.2,
+    "change": -29.2,
+    "market_cap": "362.51M",
     "type": "loser",
     "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
   },
   {
-    "ticker": "USNA",
-    "name": "USANA Health Sciences, Inc.",
-    "price": 18.9,
-    "change": 24.75,
-    "market_cap": "321.15M",
+    "ticker": "TOPP",
+    "name": "Toppoint Holdings Inc.",
+    "price": 0.55,
+    "change": 28.27,
+    "market_cap": "2.12M",
     "type": "gainer",
-    "catalyst": "Technical overnight price discovery / standard volume play."
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
   },
   {
-    "ticker": "ELRY",
-    "name": "Elroy Air, Inc.",
-    "price": 5.4,
-    "change": -22.3,
-    "market_cap": "626.86M",
-    "type": "loser",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "ABTS",
-    "name": "Abits Group Inc.",
-    "price": 1.28,
-    "change": -21.95,
-    "market_cap": "191.46K",
-    "type": "loser",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "EQS",
-    "name": "Equus Total Return, Inc.",
+    "ticker": "NIVF",
+    "name": "NewGenIvf Group Limited",
     "price": 0.41,
-    "change": -21.58,
-    "market_cap": "6.81M",
+    "change": 24.33,
+    "market_cap": "173.41K",
+    "type": "gainer",
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
+    "ticker": "FEIM",
+    "name": "Frequency Electronics, Inc.",
+    "price": 73.9,
+    "change": 21.67,
+    "market_cap": "684.74M",
+    "type": "gainer",
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
+    "ticker": "SOGP",
+    "name": "Sound Group Inc.",
+    "price": 8.95,
+    "change": 21.03,
+    "market_cap": "30.98M",
+    "type": "gainer",
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
+    "ticker": "ACRV",
+    "name": "Acrivon Therapeutics, Inc.",
+    "price": 0.71,
+    "change": -19.61,
+    "market_cap": "37.90M",
+    "type": "loser",
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
+    "ticker": "DXF",
+    "name": "Eason Technology Limited",
+    "price": 0.23,
+    "change": -17.86,
+    "market_cap": "906.07K",
+    "type": "loser",
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
+    "ticker": "OXM",
+    "name": "Oxford Industries, Inc.",
+    "price": 18.0,
+    "change": -17.2,
+    "market_cap": "325.63M",
     "type": "loser",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
   {
-    "ticker": "FGL",
-    "name": "Founder Group Limited",
-    "price": 1.06,
-    "change": 20.11,
-    "market_cap": "1.61M",
+    "ticker": "DAKT",
+    "name": "Daktronics, Inc.",
+    "price": 13.89,
+    "change": -17.03,
+    "market_cap": "805.07M",
+    "type": "loser",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "QNTM",
+    "name": "Quantum BioPharma Ltd.",
+    "price": 1.49,
+    "change": -16.2,
+    "market_cap": "15.60M",
+    "type": "loser",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "AGXI",
+    "name": "Ace Green Holdings, Inc.",
+    "price": 27.3,
+    "change": -16.0,
+    "market_cap": "1.06B",
+    "type": "loser",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "DCX",
+    "name": "Digital Currency X Technology Inc.",
+    "price": 0.23,
+    "change": 14.92,
+    "market_cap": "476.51K",
     "type": "gainer",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
   {
-    "ticker": "WBUY",
-    "name": "Webuy Global Ltd",
-    "price": 0.5,
-    "change": 19.69,
-    "market_cap": "2.74M",
+    "ticker": "LAES",
+    "name": "SEALSQ Corp",
+    "price": 3.47,
+    "change": 13.4,
+    "market_cap": "706.65M",
     "type": "gainer",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
   {
-    "ticker": "SXTC",
-    "name": "China SXT Pharmaceuticals, Inc.",
+    "ticker": "DAIC",
+    "name": "CID HoldCo, Inc.",
+    "price": 0.34,
+    "change": -12.97,
+    "market_cap": "1.00M",
+    "type": "loser",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "SGLY",
+    "name": "Compower Ltd.",
+    "price": 3.33,
+    "change": -12.83,
+    "market_cap": "2.14M",
+    "type": "loser",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "YOUL",
+    "name": "Youlife Group Inc.",
     "price": 0.18,
-    "change": -19.09,
-    "market_cap": "1.68K",
-    "type": "loser",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "USBC",
-    "name": "USBC, Inc.",
-    "price": 0.36,
-    "change": 18.97,
-    "market_cap": "119.48M",
+    "change": 11.47,
+    "market_cap": "11.90M",
     "type": "gainer",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
   {
-    "ticker": "PPBT",
-    "name": "Purple Biotech Ltd",
-    "price": 0.9,
-    "change": -16.67,
-    "market_cap": "7.91M",
-    "type": "loser",
+    "ticker": "MLSS",
+    "name": "Milestone Scientific Inc.",
+    "price": 0.27,
+    "change": 11.01,
+    "market_cap": "22.39M",
+    "type": "gainer",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
   {
-    "ticker": "VEEA",
-    "name": "Veea Inc.",
-    "price": 6.0,
-    "change": -16.55,
-    "market_cap": "14.09M",
-    "type": "loser",
+    "ticker": "JTAI",
+    "name": "Jet.AI Inc.",
+    "price": 0.56,
+    "change": 10.98,
+    "market_cap": "1.79M",
+    "type": "gainer",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
   {
-    "ticker": "ZYN",
-    "name": "PTL Limited",
-    "price": 0.33,
-    "change": -16.45,
-    "market_cap": "1.85M",
-    "type": "loser",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "HIND",
-    "name": "Vyome Holdings, Inc.",
-    "price": 0.9,
-    "change": -15.76,
-    "market_cap": "7.16M",
-    "type": "loser",
+    "ticker": "BRLT",
+    "name": "Brilliant Earth Group, Inc.",
+    "price": 1.23,
+    "change": 10.81,
+    "market_cap": "113.37M",
+    "type": "gainer",
     "catalyst": "Technical overnight price discovery / standard volume play."
   }
 ];
