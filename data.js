@@ -4,7 +4,7 @@ const fullMarketData = [
     "name": "Nexalin Technology, Inc.",
     "price": 2.25,
     "change": 43.31,
-    "market_cap": "1.94M",
+    "market_cap": "1.53M",
     "type": "gainer",
     "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
   },
@@ -13,7 +13,7 @@ const fullMarketData = [
     "name": "CaliberCos Inc.",
     "price": 0.31,
     "change": 36.34,
-    "market_cap": "2.54M",
+    "market_cap": "3.40M",
     "type": "gainer",
     "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
   },
@@ -22,7 +22,7 @@ const fullMarketData = [
     "name": "Annexon, Inc.",
     "price": 1.84,
     "change": -33.57,
-    "market_cap": "528.42M",
+    "market_cap": "305.22M",
     "type": "loser",
     "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
   },
@@ -31,7 +31,7 @@ const fullMarketData = [
     "name": "Trinity Biotech plc",
     "price": 3.85,
     "change": -29.68,
-    "market_cap": "4.45M",
+    "market_cap": "1.99M",
     "type": "loser",
     "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
   },
@@ -40,7 +40,7 @@ const fullMarketData = [
     "name": "FibroBiologics, Inc.",
     "price": 0.08,
     "change": 29.28,
-    "market_cap": "583.42K",
+    "market_cap": "467.45K",
     "type": "gainer",
     "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
   },
@@ -49,7 +49,7 @@ const fullMarketData = [
     "name": "Autozi Internet Technology (Global) Ltd.",
     "price": 0.11,
     "change": -25.61,
-    "market_cap": "10.13M",
+    "market_cap": "5.79M",
     "type": "loser",
     "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
   },
@@ -58,7 +58,7 @@ const fullMarketData = [
     "name": "SaverOne 2014 Ltd.",
     "price": 0.81,
     "change": -23.05,
-    "market_cap": "521.34M",
+    "market_cap": "297.06M",
     "type": "loser",
     "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
   },
@@ -67,7 +67,7 @@ const fullMarketData = [
     "name": "Tecogen Inc.",
     "price": 2.04,
     "change": 22.89,
-    "market_cap": "50.11M",
+    "market_cap": "54.94M",
     "type": "gainer",
     "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
   },
@@ -76,7 +76,7 @@ const fullMarketData = [
     "name": "Blaize Holdings, Inc.",
     "price": 0.26,
     "change": 22.71,
-    "market_cap": "30.73M",
+    "market_cap": "41.55M",
     "type": "gainer",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
@@ -85,7 +85,7 @@ const fullMarketData = [
     "name": "CL Workshop Group Limited",
     "price": 4.08,
     "change": -21.24,
-    "market_cap": "1.87M",
+    "market_cap": "2.34M",
     "type": "loser",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
@@ -94,7 +94,7 @@ const fullMarketData = [
     "name": "Digital Currency X Technology Inc.",
     "price": 0.15,
     "change": -21.02,
-    "market_cap": "443.19K",
+    "market_cap": "339.96K",
     "type": "loser",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
@@ -103,7 +103,7 @@ const fullMarketData = [
     "name": "Ocean Power Technologies, Inc.",
     "price": 0.19,
     "change": -20.92,
-    "market_cap": "327.44K",
+    "market_cap": "353.09K",
     "type": "loser",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
@@ -112,7 +112,7 @@ const fullMarketData = [
     "name": "Auddia Inc.",
     "price": 1.52,
     "change": -20.83,
-    "market_cap": "961.92K",
+    "market_cap": "511.02K",
     "type": "loser",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
@@ -121,7 +121,7 @@ const fullMarketData = [
     "name": "Shuttle Pharmaceuticals Holdings, Inc.",
     "price": 3.8,
     "change": 20.3,
-    "market_cap": "15.05M",
+    "market_cap": "15.39M",
     "type": "gainer",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
@@ -130,7 +130,7 @@ const fullMarketData = [
     "name": "The Hain Celestial Group, Inc.",
     "price": 0.09,
     "change": -19.83,
-    "market_cap": "10.72M",
+    "market_cap": "7.84M",
     "type": "loser",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
@@ -139,7 +139,7 @@ const fullMarketData = [
     "name": "Youlife Group Inc.",
     "price": 0.15,
     "change": -17.71,
-    "market_cap": "14.87M",
+    "market_cap": "13.21M",
     "type": "loser",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
@@ -148,7 +148,7 @@ const fullMarketData = [
     "name": "Hydrofarm Holdings Group, Inc.",
     "price": 0.33,
     "change": 17.4,
-    "market_cap": "3.76M",
+    "market_cap": "3.49M",
     "type": "gainer",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
@@ -157,7 +157,7 @@ const fullMarketData = [
     "name": "Sound Group Inc.",
     "price": 8.94,
     "change": 14.91,
-    "market_cap": "32.59M",
+    "market_cap": "32.76M",
     "type": "gainer",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
@@ -166,7 +166,7 @@ const fullMarketData = [
     "name": "EpicQuest Education Group International Limited",
     "price": 3.43,
     "change": 14.72,
-    "market_cap": "4.92M",
+    "market_cap": "4.89M",
     "type": "gainer",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
