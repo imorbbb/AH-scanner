@@ -1,181 +1,181 @@
 const fullMarketData = [
   {
-    "ticker": "NXL",
-    "name": "Nexalin Technology, Inc.",
-    "price": 2.25,
-    "change": 43.31,
-    "market_cap": "1.53M",
-    "type": "gainer",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "CWD",
-    "name": "CaliberCos Inc.",
-    "price": 0.31,
-    "change": 36.34,
-    "market_cap": "3.40M",
-    "type": "gainer",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "ANNX",
-    "name": "Annexon, Inc.",
-    "price": 1.84,
-    "change": -33.57,
-    "market_cap": "305.22M",
+    "ticker": "AMOD",
+    "name": "Alpha Modus Holdings, Inc.",
+    "price": 0.06,
+    "change": -44.11,
+    "market_cap": "6.72M",
     "type": "loser",
     "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
   },
   {
-    "ticker": "TRIB",
-    "name": "Trinity Biotech plc",
-    "price": 3.85,
-    "change": -29.68,
-    "market_cap": "1.99M",
-    "type": "loser",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "FBLG",
-    "name": "FibroBiologics, Inc.",
-    "price": 0.08,
-    "change": 29.28,
-    "market_cap": "467.45K",
+    "ticker": "AMIX",
+    "name": "Autonomix Medical, Inc.",
+    "price": 1.48,
+    "change": 41.63,
+    "market_cap": "2.14M",
     "type": "gainer",
     "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
   },
   {
-    "ticker": "AZI",
-    "name": "Autozi Internet Technology (Global) Ltd.",
+    "ticker": "BDRX",
+    "name": "Biodexa Pharmaceuticals Plc",
+    "price": 1.0,
+    "change": -23.37,
+    "market_cap": "167.87K",
+    "type": "loser",
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
+    "ticker": "NXGL",
+    "name": "NEXGEL, Inc.",
+    "price": 2.1,
+    "change": -22.81,
+    "market_cap": "1.46M",
+    "type": "loser",
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
+    "ticker": "OWLS",
+    "name": "Obook Holdings Inc.",
+    "price": 0.89,
+    "change": 20.05,
+    "market_cap": "65.37M",
+    "type": "gainer",
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
+    "ticker": "TARA",
+    "name": "Protara Therapeutics, Inc.",
+    "price": 2.12,
+    "change": -18.29,
+    "market_cap": "160.08M",
+    "type": "loser",
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
+    "ticker": "MLKN",
+    "name": "MillerKnoll, Inc.",
+    "price": 13.6,
+    "change": -17.83,
+    "market_cap": "1.14B",
+    "type": "loser",
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
+    "ticker": "LCU",
+    "name": "Lion Copper Corp.",
+    "price": 8.8,
+    "change": 17.49,
+    "market_cap": "131.44M",
+    "type": "gainer",
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
+    "ticker": "SEGG",
+    "name": "Sports Entertainment Gaming Global Corporation",
+    "price": 0.66,
+    "change": -16.96,
+    "market_cap": "3.34M",
+    "type": "loser",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "DBGI",
+    "name": "Digital Brands Group, Inc.",
     "price": 0.11,
-    "change": -25.61,
-    "market_cap": "5.79M",
-    "type": "loser",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "SVRE",
-    "name": "SaverOne 2014 Ltd.",
-    "price": 0.81,
-    "change": -23.05,
-    "market_cap": "297.06M",
-    "type": "loser",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "TGEN",
-    "name": "Tecogen Inc.",
-    "price": 2.04,
-    "change": 22.89,
-    "market_cap": "54.94M",
-    "type": "gainer",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "BZAI",
-    "name": "Blaize Holdings, Inc.",
-    "price": 0.26,
-    "change": 22.71,
-    "market_cap": "41.55M",
-    "type": "gainer",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "NWGL",
-    "name": "CL Workshop Group Limited",
-    "price": 4.08,
-    "change": -21.24,
-    "market_cap": "2.34M",
+    "change": -15.97,
+    "market_cap": "1.59M",
     "type": "loser",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
   {
-    "ticker": "DCX",
-    "name": "Digital Currency X Technology Inc.",
+    "ticker": "BTTC",
+    "name": "Black Titan Corporation",
+    "price": 0.24,
+    "change": -15.0,
+    "market_cap": "2.13M",
+    "type": "loser",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "TE",
+    "name": "T1 Energy Inc.",
+    "price": 0.92,
+    "change": -14.82,
+    "market_cap": "332.21M",
+    "type": "loser",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "ADVB",
+    "name": "Advanced Biomed Inc.",
+    "price": 2.0,
+    "change": 14.29,
+    "market_cap": "2.89M",
+    "type": "gainer",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "CYAB",
+    "name": "Cyabra, Inc.",
+    "price": 1.14,
+    "change": -14.29,
+    "market_cap": "1.85M",
+    "type": "loser",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "NUR",
+    "name": "Nuran Wireless Inc.",
+    "price": 0.22,
+    "change": 13.99,
+    "market_cap": "3.29M",
+    "type": "gainer",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "ZNB",
+    "name": "Zeta Network Group",
+    "price": 0.16,
+    "change": 13.96,
+    "market_cap": "668.66K",
+    "type": "gainer",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "ERNA",
+    "name": "Ernexa Therapeutics Inc.",
+    "price": 1.34,
+    "change": 13.56,
+    "market_cap": "2.00M",
+    "type": "gainer",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "INHD",
+    "name": "Inno Holdings Inc.",
+    "price": 1.59,
+    "change": 12.77,
+    "market_cap": "4.38M",
+    "type": "gainer",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "EDVA",
+    "name": "Endovia Health Sciences, Inc.",
     "price": 0.15,
-    "change": -21.02,
-    "market_cap": "339.96K",
-    "type": "loser",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "OPTT",
-    "name": "Ocean Power Technologies, Inc.",
-    "price": 0.19,
-    "change": -20.92,
-    "market_cap": "353.09K",
-    "type": "loser",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "AUUD",
-    "name": "Auddia Inc.",
-    "price": 1.52,
-    "change": -20.83,
-    "market_cap": "511.02K",
-    "type": "loser",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "SHPH",
-    "name": "Shuttle Pharmaceuticals Holdings, Inc.",
-    "price": 3.8,
-    "change": 20.3,
-    "market_cap": "15.39M",
+    "change": 12.25,
+    "market_cap": "1.52M",
     "type": "gainer",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
   {
-    "ticker": "HAIN",
-    "name": "The Hain Celestial Group, Inc.",
-    "price": 0.09,
-    "change": -19.83,
-    "market_cap": "7.84M",
-    "type": "loser",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "YOUL",
-    "name": "Youlife Group Inc.",
-    "price": 0.15,
-    "change": -17.71,
-    "market_cap": "13.21M",
-    "type": "loser",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "HYFM",
-    "name": "Hydrofarm Holdings Group, Inc.",
-    "price": 0.33,
-    "change": 17.4,
-    "market_cap": "3.49M",
-    "type": "gainer",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "SOGP",
-    "name": "Sound Group Inc.",
-    "price": 8.94,
-    "change": 14.91,
-    "market_cap": "32.76M",
-    "type": "gainer",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "EEIQ",
-    "name": "EpicQuest Education Group International Limited",
-    "price": 3.43,
-    "change": 14.72,
-    "market_cap": "4.89M",
-    "type": "gainer",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "TMC",
-    "name": "TMC the metals company Inc.",
-    "price": 2.14,
-    "change": 13.86,
-    "market_cap": "829.63M",
+    "ticker": "SMJF",
+    "name": "SMJ International Holdings Inc.",
+    "price": 0.31,
+    "change": 11.6,
+    "market_cap": "7.79M",
     "type": "gainer",
     "catalyst": "Technical overnight price discovery / standard volume play."
   }
