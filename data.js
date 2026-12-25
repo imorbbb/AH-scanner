@@ -1,182 +1,182 @@
 const fullMarketData = [
   {
-    "ticker": "JZ",
-    "name": "Jianzhi Education Technology Group Company Limited",
-    "price": 1.19,
-    "change": -93.04,
-    "market_cap": "16.57M",
+    "ticker": "RETO",
+    "name": "ReTo Eco-Solutions, Inc.",
+    "price": 0.13,
+    "change": -59.46,
+    "market_cap": "7.97K",
     "type": "loser",
     "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
   },
   {
-    "ticker": "CLRB",
-    "name": "Cellectar Biosciences, Inc.",
-    "price": 0.96,
-    "change": 64.49,
-    "market_cap": "10.14M",
-    "type": "gainer",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "FBLG",
-    "name": "FibroBiologics, Inc.",
-    "price": 0.03,
-    "change": 59.0,
-    "market_cap": "346.99K",
-    "type": "gainer",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "RGP",
-    "name": "Resources Connection, Inc.",
-    "price": 2.74,
-    "change": 35.72,
-    "market_cap": "95.60M",
-    "type": "gainer",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "SXTC",
-    "name": "China SXT Pharmaceuticals, Inc.",
-    "price": 0.43,
-    "change": -32.52,
-    "market_cap": "17.49K",
-    "type": "loser",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "CMRC",
-    "name": "Commerce.com, Inc.",
-    "price": 4.07,
-    "change": 25.23,
-    "market_cap": "342.58M",
-    "type": "gainer",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "MIRA",
-    "name": "MIRA Pharmaceuticals, Inc.",
+    "ticker": "RIME",
+    "name": "Algorhythm Holdings, Inc.",
     "price": 0.06,
-    "change": -24.91,
-    "market_cap": "2.50M",
+    "change": -42.71,
+    "market_cap": "431.89K",
     "type": "loser",
     "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
   },
   {
-    "ticker": "BLIN",
-    "name": "Bridgeline Digital, Inc.",
-    "price": 0.45,
-    "change": -24.73,
-    "market_cap": "5.57M",
+    "ticker": "WNW",
+    "name": "Meiwu Technology Company Limited",
+    "price": 0.7,
+    "change": -33.33,
+    "market_cap": "27.65M",
     "type": "loser",
     "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
+    "ticker": "NCI",
+    "name": "Neo-Concept International Group Holdings Limited",
+    "price": 1.84,
+    "change": -26.69,
+    "market_cap": "2.66M",
+    "type": "loser",
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
+    "ticker": "AXNX",
+    "name": "Axonex AI Group Limited",
+    "price": 1.23,
+    "change": -24.54,
+    "market_cap": "10.36M",
+    "type": "loser",
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
+    "ticker": "TAOP",
+    "name": "Taoping Inc.",
+    "price": 0.23,
+    "change": -23.07,
+    "market_cap": "2.81M",
+    "type": "loser",
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
+    "ticker": "JDZG",
+    "name": "JIADE Limited",
+    "price": 1.53,
+    "change": -22.73,
+    "market_cap": "1.03M",
+    "type": "loser",
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
+    "ticker": "AXG",
+    "name": "Solowin Holdings",
+    "price": 0.11,
+    "change": -22.39,
+    "market_cap": "137.59K",
+    "type": "loser",
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
+    "ticker": "DWSN",
+    "name": "Dawson Geophysical Company",
+    "price": 1.12,
+    "change": -20.0,
+    "market_cap": "43.57M",
+    "type": "loser",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "SRFM",
+    "name": "Surf Air Mobility Inc.",
+    "price": 0.45,
+    "change": -18.63,
+    "market_cap": "74.76M",
+    "type": "loser",
+    "catalyst": "Technical overnight price discovery / standard volume play."
   },
   {
     "ticker": "EHGO",
     "name": "Eshallgo International Inc.",
-    "price": 3.5,
-    "change": 24.56,
-    "market_cap": "3.56M",
+    "price": 3.93,
+    "change": 14.24,
+    "market_cap": "3.25M",
     "type": "gainer",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
   {
-    "ticker": "AURE",
-    "name": "Aurelion Inc.",
-    "price": 0.77,
-    "change": 15.43,
-    "market_cap": "29.73M",
+    "ticker": "NUWE",
+    "name": "Nuwellis, Inc.",
+    "price": 5.98,
+    "change": 13.91,
+    "market_cap": "2.84M",
     "type": "gainer",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
   {
-    "ticker": "AIDX",
-    "name": "20/20 Biolabs, Inc.",
-    "price": 0.12,
-    "change": -14.79,
-    "market_cap": "1.58M",
-    "type": "loser",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "CJMB",
-    "name": "Callan JMB Inc.",
-    "price": 0.22,
-    "change": -14.58,
-    "market_cap": "2.47M",
-    "type": "loser",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "FFR",
-    "name": "FF EAI Robotics Ecosystem Inc.",
-    "price": 0.74,
-    "change": 13.99,
-    "market_cap": "16.79M",
+    "ticker": "REBN",
+    "name": "Reborn Coffee, Inc.",
+    "price": 1.16,
+    "change": 13.73,
+    "market_cap": "8.79M",
     "type": "gainer",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
   {
-    "ticker": "SVAQ",
-    "name": "Silicon Valley Acquisition Corp.",
-    "price": 7.9,
-    "change": 13.51,
-    "market_cap": "202.61M",
+    "ticker": "SPRC",
+    "name": "SciSparc Ltd.",
+    "price": 0.3,
+    "change": 13.06,
+    "market_cap": "315.06K",
     "type": "gainer",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
   {
-    "ticker": "DXST",
-    "name": "Decent Holding Inc.",
-    "price": 0.41,
-    "change": -12.63,
-    "market_cap": "1.29M",
-    "type": "loser",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "CCTG",
-    "name": "CCSC Technology International Holdings Limited",
-    "price": 13.49,
-    "change": 12.51,
-    "market_cap": "8.14M",
+    "ticker": "DRK",
+    "name": "DarkHorse Technologies Inc.",
+    "price": 1.24,
+    "change": 12.73,
+    "market_cap": "11.65M",
     "type": "gainer",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
   {
-    "ticker": "NCPL",
-    "name": "Netcapital Inc.",
-    "price": 0.41,
-    "change": -12.46,
-    "market_cap": "3.30M",
-    "type": "loser",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "SFHG",
-    "name": "Samfine Creation Holdings Group Limited",
-    "price": 1.55,
-    "change": -12.43,
-    "market_cap": "7.96M",
-    "type": "loser",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "HCAC",
-    "name": "Hall Chadwick Acquisition Corp.",
-    "price": 6.55,
-    "change": 12.35,
-    "market_cap": "196.79M",
+    "ticker": "INEO",
+    "name": "INNEOVA Holdings Limited",
+    "price": 2.95,
+    "change": 10.49,
+    "market_cap": "8.64M",
     "type": "gainer",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
   {
-    "ticker": "MNOV",
-    "name": "MediciNova, Inc.",
-    "price": 0.49,
-    "change": -12.3,
-    "market_cap": "25.53M",
-    "type": "loser",
+    "ticker": "IPX",
+    "name": "IperionX Limited",
+    "price": 13.5,
+    "change": 9.5,
+    "market_cap": "446.56M",
+    "type": "gainer",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "ACTU",
+    "name": "Actuate Therapeutics, Inc.",
+    "price": 0.21,
+    "change": 9.1,
+    "market_cap": "11.42M",
+    "type": "gainer",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "PULM",
+    "name": "Pulmatrix, Inc.",
+    "price": 1.5,
+    "change": 8.85,
+    "market_cap": "5.03M",
+    "type": "gainer",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "GIBO",
+    "name": "GIBO Holdings Limited",
+    "price": 67.46,
+    "change": 8.81,
+    "market_cap": "9.14M",
+    "type": "gainer",
     "catalyst": "Technical overnight price discovery / standard volume play."
   }
 ];
