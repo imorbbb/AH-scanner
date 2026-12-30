@@ -1,181 +1,181 @@
 const fullMarketData = [
   {
-    "ticker": "FFAI",
-    "name": "Faraday Future Intelligent Electric Inc.",
-    "price": 0.05,
-    "change": -98.67,
-    "market_cap": "550.78K",
+    "ticker": "ONCY",
+    "name": "Oncolytics Biotech Inc.",
+    "price": 0.19,
+    "change": -97.5,
+    "market_cap": "23.28M",
     "type": "loser",
     "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
   },
   {
-    "ticker": "MIRA",
-    "name": "MIRA Pharmaceuticals, Inc.",
-    "price": 0.05,
-    "change": -98.32,
-    "market_cap": "2.03M",
-    "type": "loser",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "SES",
-    "name": "SES AI Corporation",
-    "price": 0.36,
-    "change": -94.99,
-    "market_cap": "482.18M",
-    "type": "loser",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "KTTA",
-    "name": "Pasithea Therapeutics Corp.",
-    "price": 0.35,
-    "change": -94.86,
-    "market_cap": "12.73M",
-    "type": "loser",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "AIDX",
-    "name": "20/20 Biolabs, Inc.",
-    "price": 0.11,
-    "change": -94.85,
-    "market_cap": "1.43M",
-    "type": "loser",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "JEM",
-    "name": "707 Cayman Holdings Limited",
-    "price": 0.28,
-    "change": -94.35,
-    "market_cap": "374.62K",
-    "type": "loser",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "DUO",
-    "name": "Fangdd Network Group Ltd.",
-    "price": 0.35,
-    "change": -91.92,
-    "market_cap": "16.42M",
-    "type": "loser",
-    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
-  },
-  {
-    "ticker": "BOXL",
-    "name": "Boxlight Corporation",
+    "ticker": "SLBT",
+    "name": "SL Science Holding Limited",
     "price": 0.16,
-    "change": -91.54,
-    "market_cap": "138.30K",
+    "change": -94.99,
+    "market_cap": "104.33M",
     "type": "loser",
     "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
   },
   {
-    "ticker": "SEGG",
-    "name": "Sports Entertainment Gaming Global Corporation",
-    "price": 0.35,
-    "change": -84.16,
-    "market_cap": "1.84M",
+    "ticker": "LGHL",
+    "name": "Lion Group Holding Ltd.",
+    "price": 0.46,
+    "change": -89.98,
+    "market_cap": "217.98K",
+    "type": "loser",
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
+    "ticker": "RENX",
+    "name": "RenX Enterprises Corp.",
+    "price": 0.73,
+    "change": -83.67,
+    "market_cap": "2.45M",
+    "type": "loser",
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
+    "ticker": "LNKS",
+    "name": "Linkers Industries Limited",
+    "price": 0.64,
+    "change": -37.22,
+    "market_cap": "992.13K",
+    "type": "loser",
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
+    "ticker": "APWC",
+    "name": "Asia Pacific Wire & Cable Corporation Limited",
+    "price": 1.23,
+    "change": 29.45,
+    "market_cap": "48.24M",
+    "type": "gainer",
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
+    "ticker": "JWEL",
+    "name": "Jowell Global Ltd.",
+    "price": 1.88,
+    "change": 23.68,
+    "market_cap": "3.35M",
+    "type": "gainer",
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
+    "ticker": "DAIC",
+    "name": "CID HoldCo, Inc.",
+    "price": 0.13,
+    "change": -22.5,
+    "market_cap": "347.13K",
+    "type": "loser",
+    "catalyst": "Technical Momentum / Micro-cap order book volume spike (No explicit news filed)."
+  },
+  {
+    "ticker": "LCFY",
+    "name": "Locafy Limited",
+    "price": 0.66,
+    "change": 22.19,
+    "market_cap": "1.27M",
+    "type": "gainer",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "SGLY",
+    "name": "Compower Ltd.",
+    "price": 7.47,
+    "change": 20.29,
+    "market_cap": "4.87M",
+    "type": "gainer",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "NEXR",
+    "name": "Nexera Technologies Ltd",
+    "price": 0.53,
+    "change": -18.59,
+    "market_cap": "253.22K",
     "type": "loser",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
   {
-    "ticker": "AXG",
-    "name": "Solowin Holdings",
-    "price": 0.14,
-    "change": 33.74,
-    "market_cap": "93.56K",
-    "type": "gainer",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "SNTI",
-    "name": "Senti Biosciences Holdings, Inc.",
-    "price": 1.49,
-    "change": 26.28,
-    "market_cap": "1.64M",
-    "type": "gainer",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "SLND",
-    "name": "Southland Holdings, Inc.",
-    "price": 0.54,
-    "change": 25.36,
-    "market_cap": "26.84M",
-    "type": "gainer",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "ZOAR",
-    "name": "Zoar Limited",
-    "price": 2.6,
-    "change": 20.37,
-    "market_cap": "414.90M",
-    "type": "gainer",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "XCH",
-    "name": "XCHG Limited",
-    "price": 4.75,
-    "change": 19.95,
-    "market_cap": "20.54M",
-    "type": "gainer",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "NWTG",
-    "name": "Newton Golf Company, Inc.",
-    "price": 0.43,
-    "change": -19.33,
-    "market_cap": "5.67M",
+    "ticker": "OPNW",
+    "name": "OpenWorld, Inc.",
+    "price": 2.1,
+    "change": -18.29,
+    "market_cap": "3.49M",
     "type": "loser",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
   {
-    "ticker": "XRX",
-    "name": "Xerox Holdings Corporation",
-    "price": 2.08,
-    "change": 17.51,
-    "market_cap": "217.13M",
-    "type": "gainer",
+    "ticker": "GDTC",
+    "name": "CytoMed Therapeutics Limited",
+    "price": 0.42,
+    "change": -17.63,
+    "market_cap": "5.39M",
+    "type": "loser",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
   {
-    "ticker": "GEMI",
-    "name": "Gemini Space Station, Inc.",
-    "price": 1.55,
-    "change": 16.1,
-    "market_cap": "224.05M",
-    "type": "gainer",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "DXST",
-    "name": "Decent Holding Inc.",
-    "price": 0.48,
-    "change": 15.71,
-    "market_cap": "1.31M",
-    "type": "gainer",
-    "catalyst": "Technical overnight price discovery / standard volume play."
-  },
-  {
-    "ticker": "TEAD",
-    "name": "Teads Holding Co.",
-    "price": 0.21,
-    "change": 13.34,
-    "market_cap": "18.85M",
-    "type": "gainer",
+    "ticker": "BDMD",
+    "name": "Baird Medical Investment Holdings Limited",
+    "price": 0.1,
+    "change": -15.09,
+    "market_cap": "3.13M",
+    "type": "loser",
     "catalyst": "Technical overnight price discovery / standard volume play."
   },
   {
     "ticker": "WHLR",
     "name": "Wheeler Real Estate Investment Trust, Inc.",
-    "price": 0.25,
+    "price": 0.29,
+    "change": 14.77,
+    "market_cap": "130.37K",
+    "type": "gainer",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "POAS",
+    "name": "Phaos Technology Holdings (Cayman) Limited",
+    "price": 1.14,
+    "change": 14.03,
+    "market_cap": "2.24M",
+    "type": "gainer",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "WETH",
+    "name": "Wetouch Technology Inc.",
+    "price": 0.75,
+    "change": 13.98,
+    "market_cap": "33.31M",
+    "type": "gainer",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "ASTI",
+    "name": "Ascent Solar Technologies, Inc.",
+    "price": 0.77,
+    "change": 13.27,
+    "market_cap": "6.55M",
+    "type": "gainer",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "ABLV",
+    "name": "Able View Global Inc.",
+    "price": 2.78,
+    "change": 13.01,
+    "market_cap": "149.10M",
+    "type": "gainer",
+    "catalyst": "Technical overnight price discovery / standard volume play."
+  },
+  {
+    "ticker": "YRD",
+    "name": "Yiren Digital Ltd.",
+    "price": 0.46,
     "change": 12.8,
-    "market_cap": "140.31K",
+    "market_cap": "37.18M",
     "type": "gainer",
     "catalyst": "Technical overnight price discovery / standard volume play."
   }
